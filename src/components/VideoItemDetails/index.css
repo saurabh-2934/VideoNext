@@ -1,0 +1,117 @@
+.homeSection {
+  padding: 10px;
+}
+.desktopView {
+  display: none;
+}
+.mobileView {
+  background: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.title {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #231f20;
+}
+
+.viewDataAndLikeContainer {
+  border-bottom: 2px solid #cccccc;
+}
+.viewData {
+  font-family: 'Roboto';
+  color: #94a3b8;
+  font-size: 15px;
+}
+.btnContainer {
+  font-family: 'Roboto';
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.likeBtn {
+  background: transparent;
+  border-width: 0px;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px 10px 0px;
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.likeBtn:hover {
+  cursor: pointer;
+}
+
+.btnIcon {
+  margin-right: 5px;
+  font-size: 18px;
+}
+.channel-description-container {
+  display: flex;
+  flex-direction: column;
+}
+.channelContainer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.channelIcon {
+  width: 20%;
+  margin-right: 20px;
+}
+.channelName {
+  font-family: 'Roboto';
+  color: #231f20;
+  font-size: 16px;
+}
+.subscribers {
+  font-family: 'Roboto';
+  color: #94a3b8;
+  font-size: 14px;
+}
+.channelDescription {
+  font-family: 'Roboto';
+  color: #475569;
+  font-size: 14px;
+}
+.darkTitle {
+  color: #f1f1f1;
+}
+.chD1 {
+  display: none;
+}
+
+.btnBgColor {
+  color: #3b82f6;
+}
+
+@media screen and (min-width: 768px) {
+  .mobileView {
+    display: none;
+  }
+  .desktopView {
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+    background: transparent;
+  }
+  .viewDataAndLikeContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .channelIcon {
+    width: 6%;
+    margin-top: -30px;
+  }
+  .chD2 {
+    display: none;
+  }
+  .chD1 {
+    display: block;
+  }
+}

@@ -1,0 +1,49 @@
+.noSavedVideosContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90.5vh;
+}
+
+.navlink {
+  text-decoration: none;
+}
+
+.listStyleForSavedVideo {
+  list-style: none;
+}
+.noVideos {
+  width: 50%;
+}
+
+.noVideoHeading {
+  font-family: 'Roboto';
+  color: #181818;
+  font-weight: 600;
+}
+
+.darkHeading {
+  color: #f8fafc;
+}
+.noVideoPara {
+  font-family: 'Roboto';
+  color: #606060;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.darkVideoPara {
+  color: #ebebeb;
+}
+@media screen and (min-width: 576px) {
+  .listStyleForSavedVideo {
+    display: flex;
+    padding-left: 50px;
+  }
+  .listStyleForSavedVideo {
+    width: 80%;
+    height: 40vh;
+    margin-bottom: 20px;
+  }
+}

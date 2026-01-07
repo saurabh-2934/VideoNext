@@ -1,0 +1,32 @@
+.sectionNotFound {
+  display: flex;
+}
+.notFoundSection {
+  height: 90.5vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background-color: #f9f9f9;
+}
+.darkNotFound {
+  background-color: #0f0f0f;
+}
+.notFoundImg {
+  width: 40%;
+}
+.notFoundImgDark {
+  width: 40%;
+}
+.headingNotFound {
+  font-family: 'Roboto';
+  color: #0f0f0f;
+}
+.darknotFoundHeading {
+  color: #f9f9f9;
+}
+.paraNotFound {
+  font-family: 'Roboto';
+  color: #909090;
+}

@@ -1,0 +1,77 @@
+.mobileBarContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.isBarToggleClass {
+  display: none;
+}
+.sideBarList {
+  list-style-type: none;
+  padding: 0px;
+  width: 100%;
+}
+.darkg {
+  background-color: #181818;
+}
+.seideBarContainer {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .mobileBarContainer {
+    display: none;
+  }
+  .seideBarContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 90.5vh;
+    width: 20%;
+  }
+  .sideBarList {
+    list-style-type: none;
+    padding: 0px;
+    margin-top: 0px;
+  }
+  .darkg {
+    background-color: #181818;
+  }
+  .contactUs {
+    font-family: 'Roboto';
+    font-size: 18px;
+    color: #0f0f0f;
+    text-align: start;
+  }
+
+  .iconContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    padding: 0px;
+    width: 70%;
+  }
+  .para {
+    font-family: 'Roboto';
+    font-size: 13px;
+    color: #0f0f0f;
+    font-weight: 500;
+  }
+  .icon {
+    width: 28px;
+    height: 28px;
+  }
+  .contactSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+  }
+  .colorText {
+    color: #f9f9f9;
+  }
+}

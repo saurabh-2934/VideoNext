@@ -1,0 +1,39 @@
+.gamingListContainer {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0px;
+}
+.navLinks {
+  text-decoration: none;
+  width: 45%;
+}
+.gamingListStyle {
+  margin-left: 13px;
+}
+.gameTitle {
+  font-family: 'Roboto';
+  color: #231f20;
+  font-weight: 600;
+}
+
+.darkparas {
+  color: #f8fafc;
+}
+.views {
+  font-family: 'Roboto';
+  color: #606060;
+  font-weight: 400;
+}
+
+@media screen and (min-width: 576px) {
+  .navLinks {
+    width: 30%;
+  }
+  .gamingListStyle {
+    margin-left: 15px;
+  }
+  .gameImg {
+    width: 100%;
+  }
+}

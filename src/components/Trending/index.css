@@ -1,0 +1,109 @@
+.sectionContent {
+  display: flex;
+  flex-direction: column;
+}
+.listStyleForVideo:hover {
+  cursor: pointer;
+}
+.navLinkTrending {
+  text-decoration: none;
+}
+.trendingListContainer {
+  list-style-type: none;
+  padding: 0px;
+}
+.trendingTitle {
+  font-family: 'Roboto';
+  color: #231f20;
+  font-weight: 600;
+}
+.darkparas {
+  color: #f8fafc;
+}
+.trending {
+  background-color: #f8fafc;
+  font-size: 35px;
+  padding: 5px;
+}
+.trendingHeading {
+  font-size: 20px;
+}
+.trendingSection {
+  background-color: #f8fafc;
+  height: 90.5vh;
+  width: 100%;
+  overflow-y: scroll;
+}
+.trendingDrkBg {
+  background-color: #0f0f0f;
+}
+.sectionContent {
+  display: flex;
+}
+.trendingImg {
+  width: 100%;
+}
+.profile {
+  padding: 10px;
+}
+.darkBgIcon {
+  background-color: #212121;
+}
+
+@media screen and (min-width: 576px) {
+  .sectionContent {
+    display: flex;
+    flex-direction: column;
+  }
+  .trendingListContainer {
+    padding: 10px;
+  }
+  .listStyleForVideo {
+    display: flex;
+    margin-bottom: 30px;
+  }
+  .trendingHeading {
+    font-size: 23px;
+  }
+  .trending {
+    font-size: 38px;
+    padding: 5px;
+  }
+  .trendingImg {
+    width: 50%;
+  }
+  .profileImageTrending {
+    display: none;
+  }
+  .profileImageUrl {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .sectionContent {
+    display: flex;
+    flex-direction: row;
+  }
+  .trendingListContainer {
+    padding: 50px;
+  }
+  .trendingHeading {
+    font-size: 28px;
+  }
+  .trending {
+    font-size: 45px;
+    padding: 8px;
+  }
+  .listStyleForVideo {
+    display: flex;
+    margin-bottom: 30px;
+  }
+
+  .trendingImg {
+    width: 50%;
+  }
+  .profileImageTrending {
+    display: none;
+  }
+}

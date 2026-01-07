@@ -1,0 +1,58 @@
+.videoList {
+  width: 100%;
+  margin-bottom: 30px;
+}
+.videoList:hover {
+  cursor: pointer;
+}
+.thumbnailUrl {
+  width: 100%;
+}
+.videoDetailContainer {
+  display: flex;
+}
+.profileImageUrl {
+  width: 50px;
+  height: 50px;
+  margin-right: 5px;
+  margin-top: 15px;
+}
+.videoDetail {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.title {
+  font-family: 'Roboto';
+  color: #475569;
+  font-weight: 500;
+}
+.channelName {
+  font-family: 'Roboto';
+  color: #475569;
+  font-weight: 400;
+}
+.views {
+  font-family: 'Roboto';
+  color: #475569;
+  font-weight: 400;
+}
+.darkpara {
+  color: #f1f1f1;
+}
+.navLink {
+  text-decoration: none;
+}
+@media screen and (min-width: 576px) {
+  .videoList {
+    width: 49%;
+    margin-right: 5px;
+    margin-bottom: 30px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .videoList {
+    width: 31%;
+    margin-left: 20px;
+    margin-bottom: 30px;
+  }
+}

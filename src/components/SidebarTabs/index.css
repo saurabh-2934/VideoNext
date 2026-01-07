@@ -1,0 +1,49 @@
+.navLink {
+  text-decoration: none;
+}
+.iconList {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-family: 'Roboto';
+  padding-left: 15px;
+  margin-bottom: 0px;
+}
+.iconList:hover {
+  cursor: pointer;
+}
+.activeColor {
+  color: #ff0000;
+}
+.notActive {
+  color: #646f7d;
+}
+.activeListbg {
+  background-color: #e2e8f0;
+  font-weight: 600;
+}
+.icon1 {
+  width: 20px;
+  height: 20px;
+  margin-right: 20px;
+}
+.tabPara {
+  color: #475569;
+  font-weight: 600;
+}
+.notTabPara {
+  color: #475569;
+  font-weight: 400;
+}
+.darkBg {
+  background-color: #1e293b;
+  color: #f9f9f9;
+  font-weight: 600;
+}
+.isActivePara {
+  color: #f9f9f9;
+}
+
+/* @media screen and (min-width: 768px) {
+  
+} */

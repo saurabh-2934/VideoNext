@@ -1,0 +1,53 @@
+.failureContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+.failureImg {
+  width: 100%;
+}
+
+.failureHeading {
+  font-family: 'Roboto';
+  font-size: 15px;
+}
+
+.failurePara {
+  font-family: 'Roboto';
+  font-size: 12px;
+  text-align: center;
+  color: #616e7c;
+}
+.darkHeading {
+  color: #f8fafc;
+}
+.darkPara {
+  color: #94a3b8;
+}
+.retryBtn {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border-width: 0px;
+  padding: 10px 30px 10px 30px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.retryBtn:hover {
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .failureImg {
+    width: 20%;
+  }
+  .failureHeading {
+    font-size: 25px;
+  }
+
+  .failurePara {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,196 @@
+.homeSection {
+  background-color: #f8fafc;
+  height: 90.5vh;
+  width: 100%;
+  overflow-y: scroll;
+}
+.homeDarkBg {
+  background-color: #0f0f0f;
+}
+
+.products-loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 60vh;
+}
+
+.bannerMainItemContainer {
+  display: flex;
+  flex-direction: column;
+}
+.bannerImg {
+  width: 35%;
+  margin-bottom: 10px;
+}
+
+.bannerContainer {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-watch-banner-bg.png');
+  background-size: cover;
+  height: 28vh;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.homeSection {
+  height: 100vh;
+  width: 100%;
+}
+.bannerPara {
+  font-family: 'Roboto';
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.getBtn {
+  font-family: 'Roboto';
+  color: #475569;
+  padding: 5px 10px 5px 10px;
+  background: transparent;
+  border-style: solid;
+  border-width: 1.5px;
+  font-weight: 500;
+  border-color: #475569;
+  width: 100px;
+  margin-bottom: 20px;
+}
+.getBtn:hover {
+  cursor: pointer;
+}
+.closeBtn:hover {
+  cursor: pointer;
+}
+.bannerPara {
+  width: 80%;
+  font-weight: 500;
+  font-size: 20px;
+}
+.btnClose {
+  background: transparent;
+  border: none;
+}
+
+.bannerDisplay {
+  display: none;
+}
+
+.contentSection {
+  padding: 10px;
+}
+.inputContainer {
+  display: flex;
+  background-color: #cccccc;
+  width: 100%;
+  align-items: center;
+  height: 30px;
+  padding: 1px;
+}
+.inputSearch {
+  outline: none;
+  width: 85%;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-family: 'Roboto';
+  background-color: #ffffff;
+  border: none;
+  height: 100%;
+}
+.searchBtn {
+  border: none;
+  color: #909090;
+  width: 25%;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 2px solid #cccccc;
+  height: 100%;
+}
+.searchBtn:hover {
+  cursor: pointer;
+}
+.darkInput {
+  background-color: #0f0f0f;
+}
+.darkBtn {
+  background-color: #606060;
+  border-left: 2px solid #909090;
+}
+.inputCont {
+  background-color: #909090;
+}
+.getBtn {
+  font-family: 'Roboto';
+  color: #475569;
+  padding: 5px 10px 5px 10px;
+  background: transparent;
+  border-style: solid;
+  border-width: 1.5px;
+  font-weight: 500;
+  border-color: #475569;
+  width: 100px;
+  margin-bottom: 20px;
+}
+.trendingIcon {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #ebebeb;
+  padding: 10px 30px 10px 30px;
+}
+.trending {
+  font-size: 60px;
+  background-color: #cbd5e1;
+  padding: 10px;
+  border-radius: 40px;
+  margin-right: 10px;
+  color: #ff0000;
+}
+.darkBgTrend {
+  background-color: #000000;
+}
+
+.TrendingHeading {
+  color: #f9f9f9;
+}
+
+@media screen and (min-width: 576px) {
+  .inputContainer {
+    width: 80%;
+  }
+}
+@media screen and (min-width: 768px) {
+  .mainSection {
+    display: flex;
+  }
+  .homeSection {
+    height: 90.5vh;
+    width: 85%;
+  }
+  .contentSection {
+    padding: 20px;
+  }
+
+  .getBtn {
+    font-family: 'Roboto';
+    color: #475569;
+    padding: 5px 10px 5px 10px;
+    background: transparent;
+    border-style: solid;
+    border-width: 1.5px;
+    font-weight: 500;
+    border-color: #475569;
+    width: 100px;
+    margin-bottom: 20px;
+  }
+  .inputContainer {
+    width: 30%;
+  }
+  .inputSearch {
+    outline: none;
+    width: 85%;
+  }
+}
